@@ -39,3 +39,7 @@ holst board create 'Планирование' --dry-run
 ## Разработка
 
 Выполните `cargo fmt --all -- --check`, `cargo clippy --locked --all-targets --all-features -- -D warnings`, `cargo test --locked` и `cargo build --locked --release`. Тесты используют локальные имитации MCP и временные файлы. См. [правила](AGENTS.md) и [руководство](CONTRIBUTING.md).
+
+## Лицензия
+
+[MIT](LICENSE)

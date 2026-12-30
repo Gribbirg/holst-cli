@@ -39,3 +39,7 @@ With `--json`, `board get` and `board search` expose `total` (all matches) and `
 ## Development
 
 Run `cargo fmt --all -- --check`, `cargo clippy --locked --all-targets --all-features -- -D warnings`, `cargo test --locked` and `cargo build --locked --release`. Tests use loopback fixtures and temporary files. See [AGENTS.md](AGENTS.md) and [contributing](CONTRIBUTING.md).
+
+## License
+
+[MIT](LICENSE)
