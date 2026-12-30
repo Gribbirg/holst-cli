@@ -3,6 +3,7 @@ name = "holst-cli"
 version = "0.1.1"
 edition = "2024"
 description = "Control Holst Desktop boards through its local MCP server"
+license = "MIT"
 publish = false
 
 [lib]
